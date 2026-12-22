@@ -1,0 +1,594 @@
+[
+  {
+    "id": "steam-4099820",
+    "name": "Ubisoft Connect Services",
+    "source": "steam",
+    "steamAppId": "4099820",
+    "category": "game",
+    "installed": true,
+    "catalogSnapshot": true,
+    "favorite": false,
+    "hidden": false,
+    "art": {
+      "logo": "logo.png",
+      "hero": "hero.jpg",
+      "capsule": "capsule.jpg",
+      "banner": "banner.jpg"
+    },
+    "screenshots": [],
+    "meta": {}
+  },
+  {
+    "id": "steam-291550",
+    "name": "Brawlhalla",
+    "source": "steam",
+    "steamAppId": "291550",
+    "category": "game",
+    "installed": false,
+    "catalogSnapshot": true,
+    "favorite": false,
+    "hidden": false,
+    "art": {
+      "hero": "hero.jpg",
+      "logo": "logo.png",
+      "capsule": "capsule.jpg",
+      "banner": "banner.jpg"
+    },
+    "screenshots": [],
+    "meta": {
+      "title": "Brawlhalla",
+      "description": "An epic platform fighter for up to 8 players online or local. Try casual free-for-alls, ranked matches, or invite friends to a private room. And it's free! Play cross-platform with millions of players on PlayStation, Xbox, Nintendo Switch, iOS, Android & Steam! Frequent updates. Over sixty Legends.",
+      "developer": "Blue Mammoth Games",
+      "publisher": "Ubisoft",
+      "franchise": "",
+      "released": 1508259660000
+    }
+  },
+  {
+    "id": "browser-ea-sports-fc-27",
+    "name": "EA SPORTS FC 27",
+    "source": "manual",
+    "category": "game",
+    "installed": true,
+    "favorite": false,
+    "hidden": false,
+    "art": {
+      "hero": "clean-background-1440p.webp",
+      "logo": "reference-logo.png",
+      "grid": "reference-icon.png",
+      "capsule": "reference-icon.png",
+      "banner": "reference-icon.png"
+    },
+    "screenshots": [],
+    "meta": {
+      "title": "EA Sports FC 27",
+      "developer": "EA SPORTS",
+      "publisher": "Electronic Arts"
+    },
+    "referenceDashboard": true
+  },
+  {
+    "id": "browser-grand-theft-auto-vi",
+    "name": "Grand Theft Auto VI",
+    "source": "manual",
+    "category": "game",
+    "installed": true,
+    "favorite": false,
+    "hidden": false,
+    "art": {
+      "hero": "background.webp",
+      "logo": "logo.png",
+      "grid": "icon.webp",
+      "capsule": "icon.webp",
+      "banner": "icon.webp"
+    },
+    "screenshots": [],
+    "meta": {
+      "title": "Grand Theft Auto VI",
+      "description": "Experience the biggest, most immersive evolution of the Grand Theft Auto series."
+    }
+  },
+  {
+    "id": "browser-red-dead-redemption-2",
+    "name": "Red Dead Redemption 2",
+    "source": "manual",
+    "category": "game",
+    "installed": true,
+    "favorite": false,
+    "hidden": false,
+    "art": {
+      "hero": "background.webp",
+      "logo": "game-logo.png",
+      "grid": "icon.webp",
+      "capsule": "icon.webp",
+      "banner": "icon.webp"
+    },
+    "screenshots": [],
+    "meta": {
+      "title": "Red Dead Redemption 2",
+      "developer": "Rockstar Games",
+      "publisher": "Rockstar Games"
+    }
+  },
+  {
+    "id": "browser-battlefield-6",
+    "name": "Battlefieldâ„¢ 6",
+    "source": "manual",
+    "category": "game",
+    "installed": true,
+    "favorite": false,
+    "hidden": false,
+    "art": {
+      "hero": "background.webp",
+      "logo": "logo.png",
+      "grid": "icon.webp",
+      "capsule": "icon.webp",
+      "banner": "icon.webp"
+    },
+    "screenshots": [],
+    "meta": {
+      "title": "Battlefield 6",
+      "developer": "Battlefield Studios",
+      "publisher": "Electronic Arts"
+    }
+  },
+  {
+    "id": "browser-black-myth-wukong",
+    "name": "Black Myth: Wukong",
+    "source": "manual",
+    "category": "game",
+    "installed": true,
+    "favorite": false,
+    "hidden": false,
+    "art": {
+      "hero": "background.webp",
+      "logo": "logo.png",
+      "grid": "icon.webp",
+      "capsule": "icon.webp",
+      "banner": "icon.webp"
+    },
+    "screenshots": [],
+    "meta": {
+      "title": "Black Myth: Wukong",
+      "developer": "Game Science",
+      "publisher": "Game Science"
+    }
+  },
+  {
+    "id": "browser-cyberpunk-2077",
+    "name": "Cyberpunk 2077",
+    "source": "manual",
+    "category": "game",
+    "installed": true,
+    "favorite": false,
+    "hidden": false,
+    "art": {
+      "hero": "background.webp",
+      "logo": "logo.png",
+      "grid": "icon.webp",
+      "capsule": "icon.webp",
+      "banner": "icon.webp"
+    },
+    "screenshots": [],
+    "meta": {
+      "title": "Cyberpunk 2077",
+      "developer": "CD PROJEKT RED",
+      "publisher": "CD PROJEKT RED"
+    }
+  },
+  {
+    "id": "browser-forza-horizon-5",
+    "name": "Forza Horizon 5",
+    "source": "manual",
+    "category": "game",
+    "installed": true,
+    "favorite": false,
+    "hidden": false,
+    "art": {
+      "hero": "background.webp",
+      "logo": "logo.png",
+      "grid": "icon.webp",
+      "capsule": "icon.webp",
+      "banner": "icon.webp"
+    },
+    "screenshots": [],
+    "meta": {
+      "title": "Forza Horizon 5",
+      "developer": "Playground Games",
+      "publisher": "Xbox Game Studios"
+    }
+  },
+  {
+    "id": "browser-forza-horizon-6",
+    "name": "Forza Horizon 6",
+    "source": "manual",
+    "category": "game",
+    "installed": true,
+    "favorite": false,
+    "hidden": false,
+    "art": {
+      "hero": "background.webp",
+      "logo": "logo.png",
+      "grid": "icon.webp",
+      "capsule": "icon.webp",
+      "banner": "icon.webp"
+    },
+    "screenshots": [],
+    "meta": {
+      "title": "Forza Horizon 6",
+      "developer": "Playground Games",
+      "publisher": "Xbox Game Studios"
+    }
+  },
+  {
+    "id": "browser-god-of-war-ragnarok",
+    "name": "God of War Ragnarök",
+    "source": "manual",
+    "category": "game",
+    "installed": true,
+    "favorite": false,
+    "hidden": false,
+    "art": {
+      "hero": "background.webp",
+      "logo": "logo.png",
+      "grid": "icon.webp",
+      "capsule": "icon.webp",
+      "banner": "icon.webp"
+    },
+    "screenshots": [],
+    "meta": {
+      "title": "God of War Ragnarök",
+      "developer": "Santa Monica Studio",
+      "publisher": "Sony Interactive Entertainment"
+    }
+  },
+  {
+    "id": "browser-grand-theft-auto-v",
+    "name": "Grand Theft Auto V",
+    "source": "manual",
+    "category": "game",
+    "installed": true,
+    "favorite": false,
+    "hidden": false,
+    "art": {
+      "hero": "background.webp",
+      "logo": "logo.png",
+      "grid": "icon.webp",
+      "capsule": "icon.webp",
+      "banner": "icon.webp"
+    },
+    "screenshots": [],
+    "meta": {
+      "title": "Grand Theft Auto V",
+      "developer": "Rockstar North",
+      "publisher": "Rockstar Games"
+    }
+  },
+  {
+    "id": "browser-hogwarts-legacy",
+    "name": "Hogwarts Legacy",
+    "source": "manual",
+    "category": "game",
+    "installed": true,
+    "favorite": false,
+    "hidden": false,
+    "art": {
+      "hero": "background.webp",
+      "logo": "logo.png",
+      "grid": "icon.webp",
+      "capsule": "icon.webp",
+      "banner": "icon.webp"
+    },
+    "screenshots": [],
+    "meta": {
+      "title": "Hogwarts Legacy",
+      "developer": "Avalanche Software",
+      "publisher": "Warner Bros. Games"
+    }
+  },
+  {
+    "id": "browser-elden-ring",
+    "name": "Elden Ring",
+    "source": "manual",
+    "category": "game",
+    "installed": true,
+    "favorite": false,
+    "hidden": false,
+    "addedAt": 1796938998898,
+    "art": {
+      "hero": "background.webp",
+      "logo": "logo.png",
+      "grid": "icon.webp",
+      "capsule": "icon.webp",
+      "banner": "icon.webp"
+    },
+    "screenshots": [],
+    "meta": {
+      "title": "Elden Ring",
+      "description": "Rise, Tarnished.",
+      "developer": "FromSoftware",
+      "publisher": "Bandai Namco Entertainment"
+    }
+  },
+  {
+    "id": "browser-marvels-spider-man-2",
+    "name": "Marvel's Spider-Man 2",
+    "source": "manual",
+    "category": "game",
+    "installed": true,
+    "favorite": false,
+    "hidden": false,
+    "addedAt": 1796940957912,
+    "art": {
+      "hero": "background.webp",
+      "logo": "logo.png",
+      "grid": "icon.webp",
+      "capsule": "icon.webp",
+      "banner": "icon.webp"
+    },
+    "screenshots": [],
+    "meta": {
+      "title": "Marvel's Spider-Man 2",
+      "developer": "Insomniac Games",
+      "publisher": "Sony Interactive Entertainment"
+    }
+  },
+  {
+    "id": "browser-the-last-of-us-part-ii-remastered",
+    "name": "The Last of Us Part II Remastered",
+    "source": "manual",
+    "category": "game",
+    "installed": true,
+    "favorite": false,
+    "hidden": false,
+    "addedAt": 1796941751461,
+    "art": {
+      "hero": "background.webp",
+      "logo": "logo.png",
+      "grid": "icon.webp",
+      "capsule": "icon.webp",
+      "banner": "icon.webp"
+    },
+    "screenshots": [],
+    "meta": {
+      "title": "The Last of Us Part II Remastered",
+      "developer": "Naughty Dog",
+      "publisher": "Sony Interactive Entertainment"
+    }
+  },
+  {
+    "id": "browser-minecraft",
+    "name": "Minecraft",
+    "source": "manual",
+    "category": "game",
+    "installed": true,
+    "favorite": false,
+    "hidden": false,
+    "addedAt": 1797117503277,
+    "art": {
+      "hero": "background.webp",
+      "logo": "logo.png",
+      "grid": "icon.webp",
+      "capsule": "icon.webp",
+      "banner": "icon.webp"
+    },
+    "screenshots": [],
+    "meta": {
+      "title": "Minecraft",
+      "developer": "Mojang Studios",
+      "publisher": "Microsoft Studios"
+    }
+  },
+  {
+    "id": "browser-roblox",
+    "name": "Roblox",
+    "source": "manual",
+    "category": "game",
+    "installed": true,
+    "favorite": false,
+    "hidden": false,
+    "addedAt": 1797118925346,
+    "art": {
+      "hero": "background.webp",
+      "logo": "logo.png",
+      "grid": "icon.webp",
+      "capsule": "icon.webp",
+      "banner": "icon.webp"
+    },
+    "screenshots": [],
+    "meta": {
+      "title": "Roblox",
+      "developer": "Roblox Corporation",
+      "publisher": "Roblox Corporation"
+    }
+  },
+  {
+    "id": "browser-nba-2k27",
+    "name": "NBA 2K27",
+    "source": "manual",
+    "category": "game",
+    "installed": true,
+    "favorite": false,
+    "hidden": false,
+    "addedAt": 1797119627084,
+    "art": {
+      "hero": "background.webp",
+      "logo": "logo.png",
+      "grid": "icon.webp",
+      "capsule": "icon.webp",
+      "banner": "icon.webp"
+    },
+    "screenshots": [],
+    "meta": {
+      "title": "NBA 2K27",
+      "developer": "Visual Concepts",
+      "publisher": "2K"
+    }
+  },
+  {
+    "id": "browser-ghost-of-yotei",
+    "name": "Ghost of Yōtei",
+    "source": "manual",
+    "category": "game",
+    "installed": true,
+    "favorite": false,
+    "hidden": false,
+    "addedAt": 1797708545049,
+    "art": {
+      "hero": "background.png",
+      "logo": "logo.png",
+      "grid": "icon.png",
+      "capsule": "icon.png",
+      "banner": "icon.png"
+    },
+    "screenshots": [],
+    "meta": {
+      "title": "Ghost of Yōtei",
+      "developer": "Sucker Punch Productions",
+      "publisher": "Sony Interactive Entertainment"
+    }
+  },
+  {
+    "id": "browser-gran-turismo-7",
+    "name": "Gran Turismo 7",
+    "source": "manual",
+    "category": "game",
+    "installed": true,
+    "favorite": false,
+    "hidden": false,
+    "addedAt": 1797710354239,
+    "art": {
+      "hero": "background.png",
+      "grid": "icon.png",
+      "capsule": "icon.png",
+      "banner": "icon.png"
+    },
+    "screenshots": [],
+    "meta": {
+      "title": "Gran Turismo 7",
+      "developer": "Polyphony Digital",
+      "description": "",
+      "publisher": "Sony Interactive Entertainment"
+    }
+  },
+  {
+    "id": "browser-assassins-creed-shadows",
+    "name": "Assassin’s Creed Shadows",
+    "source": "manual",
+    "category": "game",
+    "installed": true,
+    "favorite": false,
+    "hidden": false,
+    "addedAt": 1797713719722,
+    "art": {
+      "hero": "background.png",
+      "logo": "logo.png",
+      "grid": "icon.png",
+      "capsule": "icon.png",
+      "banner": "icon.png"
+    },
+    "screenshots": [],
+    "meta": {
+      "title": "Assassin’s Creed Shadows",
+      "developer": "Ubisoft Quebec",
+      "publisher": "Ubisoft",
+      "description": ""
+    }
+  },
+  {
+    "id": "browser-marvels-spider-man-miles-morales",
+    "name": "Marvel’s Spider-Man: Miles Morales",
+    "source": "manual",
+    "category": "game",
+    "installed": true,
+    "favorite": false,
+    "hidden": false,
+    "addedAt": 1797720028905,
+    "art": {
+      "hero": "background.png",
+      "logo": "logo.png",
+      "grid": "icon.png",
+      "capsule": "icon.png",
+      "banner": "icon.png"
+    },
+    "screenshots": [],
+    "meta": {
+      "title": "Marvel’s Spider-Man: Miles Morales",
+      "developer": "Insomniac Games",
+      "publisher": "Sony Interactive Entertainment",
+      "description": ""
+    }
+  },
+  {
+    "id": "browser-astro-bot",
+    "name": "ASTRO BOT",
+    "source": "manual",
+    "category": "game",
+    "installed": true,
+    "favorite": false,
+    "hidden": false,
+    "addedAt": 1797721663259,
+    "art": {
+      "hero": "background.png",
+      "logo": "logo.png",
+      "grid": "icon.png",
+      "capsule": "icon.png",
+      "banner": "icon.png"
+    },
+    "screenshots": [],
+    "meta": {
+      "title": "ASTRO BOT",
+      "developer": "Team ASOBI",
+      "publisher": "Sony Interactive Entertainment",
+      "description": ""
+    }
+  },
+  {
+    "id": "browser-uncharted-4-a-thiefs-end",
+    "name": "Uncharted 4: A Thief’s End",
+    "source": "manual",
+    "category": "game",
+    "installed": true,
+    "favorite": false,
+    "hidden": false,
+    "addedAt": 1797721663259,
+    "art": {
+      "hero": "background.png",
+      "logo": "logo.png",
+      "grid": "icon.png",
+      "capsule": "icon.png",
+      "banner": "icon.png"
+    },
+    "screenshots": [],
+    "meta": {
+      "title": "Uncharted 4: A Thief’s End",
+      "developer": "Naughty Dog",
+      "publisher": "Sony Interactive Entertainment",
+      "description": ""
+    }
+  },
+  {
+    "id": "browser-stray",
+    "name": "Stray",
+    "source": "manual",
+    "category": "game",
+    "installed": true,
+    "favorite": false,
+    "hidden": false,
+    "addedAt": 1797723125838,
+    "art": {
+      "hero": "background.jpg",
+      "logo": "logo.png",
+      "grid": "icon.png",
+      "capsule": "icon.png",
+      "banner": "icon.png"
+    },
+    "screenshots": [],
+    "meta": {
+      "title": "Stray",
+      "developer": "BlueTwelve Studio",
+      "publisher": "Annapurna Interactive",
+      "description": ""
+    }
+  }
+]
