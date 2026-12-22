@@ -115,7 +115,7 @@ SOFTWARE.
     async dualsenseInfo(){return [];},async passthroughStatus(){return {available:false,enabled:false,active:false};},async padFallback(){return false;},
     async padHaptic(effect){const pad=[...(navigator.getGamepads?.()||[])].find(p=>p?.vibrationActuator);if(pad)try{return await pad.vibrationActuator.playEffect('dual-rumble',{duration:100,strongMagnitude:.2,weakMagnitude:.1,...effect});}catch{}return false;},
     async captureState(){return {available:false,enabled:false,recording:false,error:'Windows capture is unavailable in the browser.'};},async captureEncoders(){return {available:false,encoders:[],settings:{}};},async captureList(){return [];},async captureLast(){return null;},
-    async downloadsState(){return {items:[],available:false};},async storageInfo(){return {drives:[{letter:'V:',label:'Virtual Game Drive (Demo)',total:2*1024**4,free:1.6*1024**4,games:0,count:1}],games:[],available:true};},
+    async downloadsState(){return {items:[],available:false};},async storageInfo(){return {drives:[],games:[],available:false};},
     async soundPacks(){return [];},async browseSoundPacks(){return {items:[],total:0,available:false};},async achievements(){return null;},
     async discordState(){return {status:'disconnected',configured:false,available:false,user:null,conversations:[],error:'Desktop Discord integration is unavailable in the browser.'};},
     async steamFriends(){return {status:'unconfigured',available:false,friends:[],online:0,error:'Desktop Steam integration is unavailable in the browser.'};},
